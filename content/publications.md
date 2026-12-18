@@ -1,6 +1,6 @@
 ---
 title: "Publications"
-date: 2026-05-02
+date: 2026-12-18
 draft: false
 tags: []
 toc: false #disable table of contents
@@ -9,16 +9,30 @@ categories: ["blog"]
 
 # Latest preprints  
 ## 2026
+G. Meucci, **T. Jansen**, P. O. Konstantinopoulou, D. Olšteins, D. J. Carrad, C. B. Maliakkal, J. Arbiol, N. Bergeal, M. Bibes, R. Citro, E. Di Gennaro, A. Kalaboukhov, N. Manca, C. A. Perroni, M. Salluzzo, P. Wójcik, F. Trier, N. Pryds, F. M. Granozio, A. Sambri, T. S. Jespersen  
+*A Negative-U Double Quantum Dot in a LaAlO₃/SrTiO₃ Membrane on Silicon*  
+[Arxiv](https://doi.org/10.48550/arXiv.2611.27428)
+
+J. Czarnecki, A. Sierant, B. Szafran, P. Szumniak, T. S. Jespersen, G. Meucci, **T. Jansen**, R. Citro, A. Maiellaro, N. Bergeal, M. Bibes, M. Salluzzo, A. Kalaboukhov, P. Wójcik  
+*Negative charging energy in LaAlO₃/SrTiO₃ quantum dots induced by SrTiO₃ polarization*  
+[Arxiv](https://doi.org/10.48550/arXiv.2610.07878)
+
 G. Meucci, P. O. Konstantinopoulou, **T. Jansen**, G. Nagda, D. J. Carrad, E. Di Gennaro, Y. Chen, N. Manca, N. Bergeal, M. Bibes, A. Kalaboukhov, M. Salluzzo, R. Citro, F. Trier, N. Pryds, F. M. Granozio, A. Sambri, T. S. Jespersen  
 *Intrinsic Negative-U Centers in Freestanding LaAlO3/SrTiO3 Micro-membranes*  
-[https://doi.org/10.48550/arXiv.2601.13366](Arxiv)
+[Arxiv](https://doi.org/10.48550/arXiv.2601.13366)
 
 ## 2025
 S. A. Kahn, L. Stampfer, S. Marti-Sanchez, D. Olsteins, D. J. Carrad, **T. Jansen**, J. Johansson, J. Arbiol, P. Krogstrup, T. S. Jespersen  
 *Phase controlled multi-terminal Josephson junction in ternary hybrid nanowire*  
-[https://doi.org/10.48550/arXiv.2511.04719](Arxiv)
+[Arxiv](https://doi.org/10.48550/arXiv.2511.04719)
 
 # Peer reviewed 
+
+## 2026
+**T. Jansen**, P. Konstantinopoulou, N. Martin, F. M. Granozio, A. Sambri, R. Bjørk, F. Trier, T. S. Jespersen  
+*Magnetic Contacts on Freestanding Superconducting LaAlO₃/SrTiO₃ Micromembranes*  
+*Advanced Electronic Materials*  
+[https://doi.org/10.1002/aelm.70665](https://doi.org/10.1002/aelm.70665)
 
 ## 2024
 **T. Jansen**, D. Jannis, R. L. Bouwmeester, Z. Zhang, M. Bokdam, G. Koster, N. Gauquelin, J. Verbeeck, A. Brinkman  
